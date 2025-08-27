@@ -102,14 +102,14 @@ export default function Footer() {
 
         <div className="my-10 text-sm text-center text-gray-600 dark:text-gray-400">
           Copyright © {new Date().getFullYear()}. Made with ♥ by{" "}
-          <a
+          {/* <a
             href="https://itgenius.co.th"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:underline"
           >
             ITGeniusEng.
-          </a>{" "}
+          </a>{" "} */}
           Illustrations from{" "}
           <a
             href="https://unsplash.com/"
